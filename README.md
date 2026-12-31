@@ -1,4 +1,4 @@
-# After... ~Wasureenu Kizuna~ (PS2): English Patch
+# After... ~ Wasureenu Kizuna ~ (PS2): English Patch
 
 ![Platform: PlayStation 2](https://img.shields.io/badge/platform-PlayStation%202-555555)
 ![Translation: Japanese to English](https://img.shields.io/badge/translation-Japanese%20%E2%86%92%20English-blue)
@@ -11,7 +11,7 @@
 [![License: GPL-3.0](https://img.shields.io/github/license/Nrlemo/After-PS2-English-Patch?cacheSeconds=300)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/Nrlemo/After-PS2-English-Patch?cacheSeconds=300)](https://github.com/Nrlemo/After-PS2-English-Patch/commits/main)
 
-An English fan patch for **After... ~Wasureenu Kizuna~** (忘れえぬ絆, Limited Edition, SLPM-65481), released only in Japan for the PlayStation 2. It is distributed as an xdelta patch for your own Japanese dump.
+An English fan patch for **After... ~ Wasureenu Kizuna ~** (忘れえぬ絆, Limited Edition, SLPM-65481), released only in Japan for the PlayStation 2. It is distributed as an xdelta patch for your own Japanese dump.
 
 <p align="center">
   <img src="screenshots/cover.png" width="640" alt="After... English Translation Patch">
