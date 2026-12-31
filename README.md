@@ -4,6 +4,12 @@
 ![Translation: Japanese to English](https://img.shields.io/badge/translation-Japanese%20%E2%86%92%20English-blue)
 ![Status: beta](https://img.shields.io/badge/status-beta%20(testers%20wanted)-orange)
 ![Font: VWF](https://img.shields.io/badge/font-variable--width%20(VWF)-purple)
+[![Release: Beta 1](https://img.shields.io/badge/release-beta1-yellow)](https://github.com/Nrlemo/After-PS2-English-Patch/releases/tag/beta1)
+[![xdelta downloads](https://img.shields.io/github/downloads/Nrlemo/After-PS2-English-Patch/beta1/after-en.xdelta?label=xdelta%20downloads&color=brightgreen&cacheSeconds=300)](https://github.com/Nrlemo/After-PS2-English-Patch/releases/download/beta1/after-en.xdelta)
+[![Total downloads](https://img.shields.io/github/downloads/Nrlemo/After-PS2-English-Patch/total?label=total%20downloads&cacheSeconds=300)](https://github.com/Nrlemo/After-PS2-English-Patch/releases)
+[![Open issues](https://img.shields.io/github/issues/Nrlemo/After-PS2-English-Patch?label=issues&cacheSeconds=300)](https://github.com/Nrlemo/After-PS2-English-Patch/issues)
+[![License: GPL-3.0](https://img.shields.io/github/license/Nrlemo/After-PS2-English-Patch?cacheSeconds=300)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/Nrlemo/After-PS2-English-Patch?cacheSeconds=300)](https://github.com/Nrlemo/After-PS2-English-Patch/commits/main)
 
 An English fan patch for **After... ~Wasureenu Kizuna~** (忘れえぬ絆, Limited Edition, SLPM-65481), released only in Japan for the PlayStation 2. It is distributed as an xdelta patch for your own Japanese dump.
 
@@ -12,9 +18,9 @@ An English fan patch for **After... ~Wasureenu Kizuna~** (忘れえぬ絆, Limit
   <br><sub>Game artwork and logo © Pionesoft / Ciel / Tony / rpm, shown only to identify the game.</sub>
 </p>
 
-**Download:** [Releases](https://github.com/Nrlemo/After-PS2-English-Patch/releases) (Beta 1 is not published yet)
+**Download:** [Beta 1 (pre-release)](https://github.com/Nrlemo/After-PS2-English-Patch/releases/tag/beta1) · [All releases](https://github.com/Nrlemo/After-PS2-English-Patch/releases)
 
-> 🧪 **Beta: testers wanted!** The translation is a draft and not every route has been played. Please [report what you find](https://github.com/Nrlemo/After-PS2-English-Patch/issues).
+> 🧪 **Beta: testers wanted!** The translation is an unreviewed draft and not every route has been played. Please [report what you find](https://github.com/Nrlemo/After-PS2-English-Patch/issues).
 
 ## What is translated
 
@@ -50,7 +56,7 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | `after-en.xdelta` (Beta 1) | `f4f6c251995dc5d3853d01fd25270432` | 3,508,807 B |
 | Patched ISO (result) | `a311b9dcfd7d6a241deb1c82c97abf57` | 1,273,266,176 B |
 
-**2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/After-PS2-English-Patch/releases) (once published).
+**2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/After-PS2-English-Patch/releases) ([direct link](https://github.com/Nrlemo/After-PS2-English-Patch/releases/download/beta1/after-en.xdelta)).
 
 **3. Apply it**
 
@@ -67,14 +73,9 @@ Your original ISO is never modified. You can check any file with `scripts/verify
 
 > 💾 **Start a New Game.** Save files store text, so a save made with the Japanese game keeps showing Japanese in its preview and in the lines it stored.
 
-## How it was translated
-
-The translation was made with AI assistance (Anthropic's Claude, through Claude Code), from the Japanese text, with a shared glossary and a speech profile for each character. No other translation was used as a source. Name and style decisions were made by the maintainer.
-
-The text is still a **draft**: it passed automated checks, but it has not had a full review pass.
-
 ## Known issues
 
+- The character Keisho (慶生) is called "Keisei" in part of the script.
 - Not every route has been checked in-game; some lines may be badly wrapped or read oddly.
 - The title logo, staff and cast credits, videos and signs painted on backgrounds are still in Japanese.
 - Not tested on real hardware.
